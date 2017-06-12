@@ -8,6 +8,7 @@ Welcome to the FeedsAnalyzer wiki!
    * Feeds - pliki zawierające dane notek prasowych - nazwa odpowiada nazwie kodowej notki
    * TaggedFeeds - pliki Feeds po przeprowadzonym procesie tagowania
  * pliki orgs.csv, orgs_short.csv - zawierają słowniki do tagowania notek według organizacji
+ * pliki Dico_Country_Free.csv i Dico_Ebola_Free.scv - pliki z tagami krajów i eboli
  * plik tagsAndCountries - zawiera pary trzy literowy skrótowiec - nazwa kraju -> plik służy do wstawienia tagów i krajów do tabel tags i countries
  * skrypt run.sh - uruchomienie spowoduje pobranie nowych notek --> uruchomienie klasy rss/Main
  * katalog src zawiera kod źródłowy systemu:
